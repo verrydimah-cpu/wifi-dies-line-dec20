@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "When the Wi-Fi dies, I post my thoughts on sticky notes by the fridge, "
-    "inventing social media for an audience of whoever needs milk."
+    "When the Wi-Fi dies, I finally go outside and touch grass — "
+    "specifically the patch by my neighbor's window, where their signal is strongest."
 )
 
 
